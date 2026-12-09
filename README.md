@@ -4,6 +4,10 @@
 "Asymmetric Reversals", NBER Working Paper 35840, October 2026.
 <http://www.nber.org/papers/w35840>. The paper does not link code or data.
 
+[Post-2022 test through 4 December 2026](results/audit_20261207/OUT_OF_SAMPLE.md) covers matched ASRES and tradable RES portfolios, filing dates, next-close execution and costs.
+
+[Illustrated replication report, 9 December 2026](results/RESULTS.md) compares Tables 1, 7 and 9 with historical U.S. listings and measures how survivor selection and unresolved delisting payouts change ASRES relative to RES. [Aggregate results](results/all_market_20261208/README.md)
+
 ## What is replicated
 
 The paper splits each stock's daily excess return into a systematic part
@@ -26,7 +30,9 @@ ratio.
 | `exp/exp5_irf.py` | Section 6: dense (Eq. 19) and spline (Eqs. 22–24) impulse responses, Figure 7 aggregation weights |
 | `exp/exp6_asres.py` | Section 7, Tables 7–9: STREV, RES and ASRES factors |
 
-Results and the comparison with the paper are in `results/RESULTS.md`.
+Across 207 paired holding months through December 2022, next-close gross means in the historical U.S. universe were +0.28% for tradable RES and +0.19% for ASRES. Both means were negative over the 47 full months from January 2023 through November 2026. The [replication report](results/RESULTS.md) gives the paper comparison, paired confidence intervals and survivor-selection test. A [PDF edition](docs/Asymmetric_Reversals_Replication.pdf) is available.
+
+The commands below run the original 2011–2022 implementation. Its [results and deviations from the paper](results/RESULTS_2011_2022.md) document that run. The December audit used separate archived inputs and code.
 
 ## Data
 
@@ -43,7 +49,7 @@ Results and the comparison with the paper are in `results/RESULTS.md`.
 The paper uses CRSP, Compustat and the JKP characteristics for 1972–2022.
 Massive bars and statements cover the later part of that period only; the
 sample used here and all other differences are listed in
-`results/RESULTS.md` ("Deviations from the paper").
+[the original results](results/RESULTS_2011_2022.md) ("Deviations from the paper").
 
 ## Setup and usage
 

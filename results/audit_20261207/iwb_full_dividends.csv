@@ -1,0 +1,9 @@
+model,signal,scenario,n,price_pct,with_div_pct,delta_pp,t,checked_stock_months,linked_events
+price14,RES,verified_dividends_added,42,-0.07764312638486243,-0.07796046106593636,-0.000317334681073994,-0.042137052289202566,89636,21589
+price14,RES,all_constituents_checked,0,,,,,89636,21589
+price14,ASRES,verified_dividends_added,29,0.13930360423883484,0.09454173941845098,-0.04476186482038388,-3.8547872787291944,89636,21589
+price14,ASRES,all_constituents_checked,0,,,,,89636,21589
+accounts_ff49,RES,verified_dividends_added,38,0.03293658723639065,0.03958745396964389,0.0066508667332532126,1.0058075504289608,89636,21589
+accounts_ff49,RES,all_constituents_checked,0,,,,,89636,21589
+accounts_ff49,ASRES,verified_dividends_added,32,-0.42566855914428664,-0.48118693191852024,-0.05551837277423348,-4.049772150869868,89636,21589
+accounts_ff49,ASRES,all_constituents_checked,0,,,,,89636,21589

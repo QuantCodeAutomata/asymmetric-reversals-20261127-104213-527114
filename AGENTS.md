@@ -19,7 +19,8 @@ anomaly zoo, daily impulse responses and the out-of-sample ASRES factor.
   figures to `results/`.
 - `tests/` — pytest suite; `tests/conftest.py` registers the `market_data`
   marker and the session fixture that loads a small cached slice.
-- `results/RESULTS.md` — comparison with the paper, deviations, items not reproduced.
+- `results/RESULTS.md` — December audit of the QCA and IWB panels.
+- `results/RESULTS_2011_2022.md` — comparison for the original experiment commands below.
 
 ## Commands (from the repository root)
 
@@ -38,7 +39,7 @@ bash reproduce.sh                         # tests and all experiments
 ```
 
 There is a single configuration (the one in `src/config.py`); its sample is
-set by the coverage of the data source, as described in `results/RESULTS.md`.
+set by the coverage of the data source, as described in `results/RESULTS_2011_2022.md`.
 
 ## Conventions
 
@@ -51,5 +52,5 @@ set by the coverage of the data source, as described in `results/RESULTS.md`.
   date-indexed series, caches or `.html` files; `results/` holds only
   aggregate tables and static figures.
 - Rerunning an experiment overwrites its files in `results/`; the numbers and
-  verdicts in `results/RESULTS.md` must then be checked against the new files
+  verdicts in `results/RESULTS_2011_2022.md` must then be checked against the new files
   and updated by hand.
